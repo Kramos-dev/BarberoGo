@@ -1,0 +1,13 @@
+keyword,avg_monthly_searches,target_path
+barbería,5000,/
+barbería cerca de mí,5000,/
+barbero,500,/
+barbero a domicilio,50,/
+barbería a domicilio,50,/
+barberia san jose,500,/zonas/san-jose/
+barberia santa ana,500,/zonas/santa-ana/
+barberia san pedro,500,/zonas/montes-de-oca/
+corte de cabello a domicilio,50,/servicios/corte-de-pelo/
+barberia de lujo,50,/servicios/grooming-vip/
+barberia 24 horas,50,/servicios/barbero-24-7/
+barbero 24 horas,,/servicios/barbero-24-7/
