@@ -33,3 +33,12 @@
 - [paquetes/grupos-eventos](https://barbergocr.com/paquetes/grupos-eventos/)
 - [paquetes/empresas-hoteles](https://barbergocr.com/paquetes/empresas-hoteles/)
 - [en/mobile-barber](https://barbergocr.com/en/mobile-barber/)
+
+## Cobertura nacional (solicitudes sujetas a disponibilidad)
+- [San José](https://barbergocr.com/cobertura/san-jose/)
+- [Alajuela](https://barbergocr.com/cobertura/alajuela/)
+- [Heredia](https://barbergocr.com/cobertura/heredia/)
+- [Cartago](https://barbergocr.com/cobertura/cartago/)
+- [Guanacaste](https://barbergocr.com/cobertura/guanacaste/)
+- [Puntarenas](https://barbergocr.com/cobertura/puntarenas/)
+- [Limón](https://barbergocr.com/cobertura/limon/)
